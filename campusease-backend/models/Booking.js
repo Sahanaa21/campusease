@@ -1,9 +1,8 @@
-// backend/models/Booking.js
 const mongoose = require("mongoose");
 
 const bookingSchema = new mongoose.Schema({
   classroom: { type: mongoose.Schema.Types.ObjectId, ref: "Classroom", required: true },
-  bookedBy: { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true }, // renamed for clarity
+  bookedBy: { type: mongoose.Schema.Types.ObjectId, ref: "User", required: true }, // fixed name
   timeSlot: { type: String, required: true },
   createdAt: { type: Date, default: Date.now }
 });
