@@ -1,6 +1,14 @@
 # CampusEase
 
-A campus-oriented application prototype with an Expo mobile frontend and a Node.js backend.
+A campus-services application prototype with an Expo mobile frontend and a Node.js backend.
+
+## Application modules
+
+- Classroom booking and classroom information.
+- Timetable and faculty locator screens.
+- Notifications, authentication and student profile interface.
+
+The source contains corresponding screens, API routes and database models; runtime behavior has not been independently verified.
 
 ## Technology stack
 
@@ -34,7 +42,7 @@ npm ci
 npm start
 ```
 
-Configure the backend environment and frontend API address for your own development environment before running. Expo provides local device and emulator development options.
+Copy `campusease-backend/.env.example` to `campusease-backend/.env`, then configure the backend environment and frontend API address for your own development environment before running. Expo provides local device and emulator development options.
 
 ## Status and security
 
